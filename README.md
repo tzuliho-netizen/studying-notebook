@@ -21,6 +21,7 @@ Last updated 最後更新: 2026-12-16
 1. [Difference-in-differences (DID) 差異中的差異](methods/01_did.md)
 2. [Why use log and log(y+1)? 為什麼要取對數](methods/02_log_and_log1p.md)
 3. [PPML (Poisson pseudo-maximum likelihood) 泊松擬最大概似估計](methods/03_ppml.md)
+4. [Event study 事件研究法](methods/04_event_study.md)
 
 ### Papers 論文
 1. [Santos Silva & Tenreyro (2006), "The Log of Gravity"](papers/santos_silva_tenreyro_2006_log_of_gravity.md)

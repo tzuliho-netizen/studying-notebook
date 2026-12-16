@@ -56,7 +56,7 @@ Agarwal, Chang, Ghosh & Sarkar (2025), "Economic Opportunity Costs: Banking Acce
 - Outcome 結果: school enrollment (log).
 - Result 結果: secondary enrollment falls about 13.4%; primary enrollment rises about 3.1%.
 - Checks 檢查: event study (no pre-trends), new staggered-DID estimators, placebo tests.
-- Full summary 完整摘要: `../../summaries/banking_access_education_summary.md`
+- Full summary 完整摘要: `../summaries/banking_access_education_summary.md`
 
 ## R code (fixest)
 ```r
