@@ -4,6 +4,13 @@
 Model the outcome **in levels** as `E[y | X] = exp(Xβ)`, and estimate β with a Poisson regression. It works with zeros and still gives a % interpretation.
 直接對 y（不取對數）建立 `y = exp(Xβ)` 的模型，用 Poisson 迴歸估計。可以處理 0，又能解讀成百分比。
 
+## When to use 適用情境
+- y is **non-negative** with **many zeros** (trade flows, patents, loans, hours) and you want a **% effect on the mean**. y 非負且有很多 0，想要百分比效果。
+- **Gravity models** of trade (standard method since Santos Silva & Tenreyro 2006). 貿易引力模型。
+- You suspect **heteroskedasticity** would bias log-linear OLS. 擔心異質變異使對數 OLS 有偏誤。
+- Works with fixed effects and DID (`fepois` / `ppmlhdfe`). 可搭配固定效果與 DID。
+- Not a good fit 不適合: y can be negative; or you care about the median / distribution, not the mean.
+
 ## Why "pseudo" 為什麼叫「擬」？
 - y does **not** need to be a count or follow a Poisson distribution. y can be trade dollars, income, enrollment.
   y 不需要是計數資料，也不需要服從 Poisson 分配。

@@ -16,8 +16,11 @@ Add new terms in alphabetical order. 依字母順序新增。
 - **Intensive margin** 內延邊際: change in the size of y among those with y > 0.
 - **Jensen's inequality** 詹森不等式: for concave log, E[log y] ≤ log E[y].
 - **Parallel trends** 平行趨勢: without treatment, treated and control would move the same way.
-- **Pre-trends** 事前趨勢: differences between groups before treatment; should be close to 0.
+- **Placebo test** 安慰劑檢驗: rerun the model with a fake treatment (time, group, or outcome); expect no effect. → methods/05_placebo_tests.md
 - **PPML** 泊松擬最大概似估計: Poisson regression for E[y|X] = exp(Xβ); handles zeros. → methods/03_ppml.md
+- **Pre-trends** 事前趨勢: differences between groups before treatment; should be close to 0.
+- **Randomization inference** 隨機化推論: p-value from re-assigning treatment at random many times.
 - **Relative time (rel_time)** 相對事件時間: year − treatment year.
+- **Robustness check** 穩健性檢查: extra test showing the main result holds under other choices.
 - **Staggered DID** 交錯／分批 DID: units treated at different times.
 - **TWFE (two-way fixed effects)** 雙向固定效果: regression with unit and time FE.

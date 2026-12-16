@@ -4,6 +4,13 @@
 Compare **how much the treated group changed** with **how much the control group changed** over the same time.
 比較「處理組的變化」和「控制組的變化」，兩個變化的差就是政策效果。
 
+## When to use 適用情境
+- A policy or event hits **some units but not others** (treated vs control). 政策只影響部分單位。
+- You have data **before and after** the event for both groups (panel or repeated cross-section). 兩組都有事前與事後資料。
+- Treatment is **not random**, but you believe the two groups would have moved in parallel without it. 處理非隨機，但相信平行趨勢成立。
+- Not a good fit 不適合: no clean control group, or groups were already trending apart before the event.
+- If treatment starts in **different years** for different units → use the staggered DID estimators below.
+
 ## The basic 2x2 formula 基本 2x2 公式
 
 |  | Before 之前 | After 之後 | Change 變化 |

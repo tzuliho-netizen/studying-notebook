@@ -7,6 +7,12 @@ Show the treatment effect **period by period** around an event, not just one ave
 Note: the name means two different things. In **applied micro** (DID setting) it is a dynamic DID. In **finance** it is a study of stock returns around an announcement. Both are below.
 注意：「事件研究」在應用個體（DID）和財務領域意思不同，下面分開說明。
 
+## When to use 適用情境
+- **DID event study:** you have a DID with **several periods before and after** the event and want to (1) **check pre-trends** and (2) see **how the effect changes over time**. Report it with almost every DID. 幾乎每個 DID 都應附事件研究圖。
+- Use **Sun & Abraham / Callaway & Sant'Anna** when treatment timing is **staggered**. 分批處理時用新方法。
+- **Finance event study:** you want the **market reaction** to a dated announcement (earnings, merger, policy news) using daily stock returns. 想看市場對公告的反應。
+- Not a good fit 不適合: only one period before and after (use a 2x2 DID); event date is unclear or news leaked slowly.
+
 ---
 
 ## Part 1. Event study in a DID setting 在 DID 中的事件研究

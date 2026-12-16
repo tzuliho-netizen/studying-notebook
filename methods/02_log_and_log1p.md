@@ -4,6 +4,11 @@
 Taking logs turns **level changes** into **percentage changes**, which are easier to compare.
 取對數可以把「絕對變化」變成「百分比變化」，比較容易比較。
 
+## When to use 適用情境
+- **log(y):** y is always > 0 and you want a **% effect** or an **elasticity**; y is skewed (income, trade, firm size). y 全為正，想要百分比效果或彈性。
+- **log(y+1) / arcsinh(y):** only as a quick check when zeros are **few** and the treatment does not move units from 0 to positive. 只有少數 0 時作為簡單檢查。
+- Not a good fit 不適合: many zeros and you care about a % effect → use **PPML** ([03](03_ppml.md)) instead.
+
 ## Four reasons to use log(y) 用 log(y) 的四個理由
 1. **Percent interpretation 百分比解讀**
    In `log(y) = α + βX`, a one-unit increase in X changes y by about **100·β %**.
