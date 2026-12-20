@@ -3,7 +3,7 @@
 A personal notebook for econometrics, papers, and R/Stata.
 個人學習筆記：計量方法、論文筆記、R/Stata 程式。
 
-Last updated 最後更新: 2026-12-16
+Last updated 最後更新: 2026-12-20
 
 ## How this notebook is organized 筆記結構
 
@@ -13,6 +13,7 @@ Last updated 最後更新: 2026-12-16
 | `papers/` | Notes on papers I read 論文筆記 |
 | `coding/` | R and Stata learning notes and code 程式學習 |
 | `glossary.md` | Short definitions of key terms 名詞小辭典 |
+| `chat_logs/` | Records of my chats with Claude and their conclusions 與 Claude 的對話紀錄與結論 |
 | `summaries/` | Full paper summaries, Word files, and slides 論文摘要、Word 檔與簡報 |
 
 ## Index 目錄
@@ -28,6 +29,10 @@ Last updated 最後更新: 2026-12-16
 1. [Santos Silva & Tenreyro (2006), "The Log of Gravity"](papers/santos_silva_tenreyro_2006_log_of_gravity.md)
 2. [Chen & Roth (2024), "Logs with Zeros? Some Problems and Solutions"](papers/chen_roth_2024_logs_with_zeros.md)
 3. Agarwal et al. (2025), banking access and education: [summary](summaries/banking_access_education_summary.md) (also [Word](summaries/banking_access_education_bilingual.docx) and [slides](summaries/banking_access_education_slides_white.pptx))
+4. [Qiu, Liu, Zhang & Lien (2026), "The Pure Beta Network" 純貝塔網路](papers/qiu_liu_zhang_lien_2026_pure_beta_network.md) · [easy guide 白話版](summaries/pure_beta_network_easy_guide.md) · [detailed Word guide 詳細版](summaries/pure_beta_network_bilingual.docx)
+
+### Chat logs 對話紀錄
+1. [2026-12-20 Pure Beta Network paper 純貝塔網路論文](chat_logs/2026-12-20_pure_beta_network.md)
 
 ### Coding 程式
 1. [Next steps to learn R / Stata 學習 R/Stata 的下一步](coding/r_stata_next_steps.md)

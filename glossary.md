@@ -5,16 +5,23 @@ Add new terms in alphabetical order. 依字母順序新增。
 - **arcsinh(y)** 反雙曲正弦: log(y + √(y²+1)); like log but defined at 0. Same units problem as log(1+y).
 - **ATE (average treatment effect)** 平均處理效果: average effect of a treatment across units.
 - **Base period** 基期: the omitted period (usually t = −1) that other event-study coefficients are compared to.
+- **Beta (factor loading)** 貝塔／因子負荷: how strongly a stock's return moves with a factor. → papers/qiu_liu_zhang_lien_2026_pure_beta_network.md
 - **CAR (cumulative abnormal return)** 累積異常報酬: sum of abnormal returns over the event window.
 - **Clustered standard errors** 群聚標準誤: SEs that allow errors to be correlated within a group (e.g., village).
+- **Cross-sectional regression** 橫斷面迴歸: regress all stocks' returns on their characteristics on one date; slopes = factor returns.
 - **DID (difference-in-differences)** 差異中的差異: compare the change in treated vs control units. → methods/01_did.md
 - **Elasticity** 彈性: % change in y from a 1% change in x.
 - **Event study** 事件研究法: estimates effects for each period before/after treatment; checks pre-trends. → methods/04_event_study.md
 - **Extensive margin** 外延邊際: change in whether y > 0 (from zero to positive).
+- **Factor** 因子: a common force that moves many stocks (market, size, value, momentum).
 - **Fixed effects (FE)** 固定效果: dummies that absorb constant differences across units or years.
+- **GRS test** GRS 檢定: tests whether all alphas of test portfolios are jointly zero (Gibbons, Ross & Shanken 1989).
 - **Heteroskedasticity** 異質變異: error variance changes with X.
 - **Intensive margin** 內延邊際: change in the size of y among those with y > 0.
 - **Jensen's inequality** 詹森不等式: for concave log, E[log y] ≤ log E[y].
+- **Latent factor** 潛在因子: a factor learned from data instead of chosen in advance.
+- **Out-of-sample** 樣本外: tested on data the model did not see during training.
+- **Overfitting** 過度配適: a model learns noise, fits past data well but predicts badly.
 - **Parallel trends** 平行趨勢: without treatment, treated and control would move the same way.
 - **Placebo test** 安慰劑檢驗: rerun the model with a fake treatment (time, group, or outcome); expect no effect. → methods/05_placebo_tests.md
 - **PPML** 泊松擬最大概似估計: Poisson regression for E[y|X] = exp(Xβ); handles zeros. → methods/03_ppml.md
@@ -22,5 +29,7 @@ Add new terms in alphabetical order. 依字母順序新增。
 - **Randomization inference** 隨機化推論: p-value from re-assigning treatment at random many times.
 - **Relative time (rel_time)** 相對事件時間: year − treatment year.
 - **Robustness check** 穩健性檢查: extra test showing the main result holds under other choices.
+- **SDF (stochastic discount factor)** 隨機折現因子: one rule that prices all assets, E[M·r] = 0; same as the max-Sharpe portfolio.
+- **Sharpe ratio** 夏普比率: average excess return ÷ its standard deviation (return per unit of risk).
 - **Staggered DID** 交錯／分批 DID: units treated at different times.
 - **TWFE (two-way fixed effects)** 雙向固定效果: regression with unit and time FE.
